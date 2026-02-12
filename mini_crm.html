@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мини-CRM клиентов</title>
+</head>
+<body>
+    <h1>Мини-CRM клиентов</h1>
+    
+    <h2>Добавить клиента</h2>
+        <div>
+            <div>Имя клиента:</div>
+                <input id="clientName" type="text" placeholder="Например: Анна" />
+        </div>
+
+        <div> 
+            <label>
+                <input id="clientActive" type="checkbox" />Активный клиент</label>
+        </div>
+        <div>
+            <button id="addBtn">Добавить</button>
+        </div>
+
+    <hr/>
+
+    <h2>Просмотр</h2>
+        <button onClick="showAll()">Показать всех</button>
+        <button onClick="onlyActive()">Показать только активных</button>
+
+    <hr/>
+
+    <h2>Счетчик активных</h2>
+        <div id="activeCount">Активные клиенты: </div>
+
+    <hr/>
+
+    <h2>Список клиентов</h2>  
+        <div id="ListAllClients"></div>
+
+    <script src="mini_crm.js"></script>
+</body>
+</html>
